@@ -8,9 +8,9 @@ This repository hosts the official implementation of the paper:
 
 ## 🚀 Status
 
-Coming soon...
+The manuscript is currently under R1 revision/review at **Information Sciences**.
 
-The official source code will be made accessible following the acceptance of the manuscript (at https://github.com/oracion7/Spin).
+The official source code will be made publicly available as soon as the paper is accepted (at https://github.com/oracion7/Spin).
 
 ---
 
